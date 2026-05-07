@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- ============================================================
+     PRIMARY META
+     ============================================================ -->
+<title>Chase Construction LLC · Custom Homes & Remodels · Hailey, Idaho</title>
+<meta name="description" content="Chase Construction LLC — owner-led custom homes, log & timber homes, remodels, additions, and foundations in Hailey, Ketchum, and the Wood River Valley. Call Mike Chase: (208) 720-2611." />
+<meta name="author" content="Mike Chase — Chase Construction LLC" />
+<link rel="canonical" href="https://chaseconstruction.com/" />
+
+<!-- ============================================================
+     OPEN GRAPH (Facebook, LinkedIn, iMessage, Slack, etc.)
+     ============================================================ -->
+<meta property="og:type"        content="website" />
+<meta property="og:url"         content="https://chaseconstruction.com/" />
+<meta property="og:title"       content="Chase Construction LLC · Hailey, Idaho General Contractor" />
+<meta property="og:description" content="Owner-led custom homes, log & timber homes, remodels, and additions in the Wood River Valley. No shortcuts. No run-around. Call Mike: (208) 720-2611." />
+<meta property="og:image"       content="https://chaseconstruction.com/assets/og-image.jpg" />
+<!-- SWAP: replace with a real project photo (1200×630px recommended) -->
+<meta property="og:image:width"  content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale"       content="en_US" />
+<meta property="og:site_name"    content="Chase Construction LLC" />
+
+<!-- ============================================================
+     TWITTER / X CARD
+     ============================================================ -->
+<meta name="twitter:card"        content="summary_large_image" />
+<meta name="twitter:title"       content="Chase Construction LLC · Hailey, Idaho" />
+<meta name="twitter:description" content="Owner-led custom homes, log & timber builds, remodels, and additions in the Wood River Valley." />
+<meta name="twitter:image"       content="https://chaseconstruction.com/assets/og-image.jpg" />
+
+<!-- ============================================================
+     FAVICON — uses the logo mark SVG inline as a data URI
+     ============================================================ -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28' fill='none'><path d='M2 24 L14 4 L26 24 Z' stroke='%23161310' stroke-width='1.5' stroke-linejoin='round'/><path d='M9 18 L14 10 L19 18' stroke='%23c44a1a' stroke-width='1.5' stroke-linejoin='round'/></svg>" />
+
+<!-- ============================================================
+     JSON-LD STRUCTURED DATA — LocalBusiness schema
+     Helps Google show your phone, address & hours in search results
+     ============================================================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "Chase Construction LLC",
+  "description": "Owner-led general contractor specializing in custom homes, log and timber homes, additions, remodels, foundations, and decks in Hailey, Idaho and the Wood River Valley.",
+  "url": "https://chaseconstruction.com",
+  "telephone": "+1-208-720-2611",
+  "email": "mike@chaseconstruction.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "221 S River St, Suite 1D",
+    "addressLocality": "Hailey",
+    "addressRegion": "ID",
+    "postalCode": "83333",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.5185,
+    "longitude": -114.3168
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }
+  ],
+  "areaServed": [
+    { "@type": "City", "name": "Hailey" },
+    { "@type": "City", "name": "Bellevue" },
+    { "@type": "City", "name": "Ketchum" },
+    { "@type": "City", "name": "Sun Valley" }
+  ],
+  "priceRange": "$$$$",
+  "founder": {
+    "@type": "Person",
+    "name": "Mike Chase",
+    "jobTitle": "Owner / General Contractor"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "reviewCount": "12",
+    "bestRating": "5"
+  }
+}
+</script>
+
+<!-- ============================================================
+     FONTS — Google Fonts
+     ============================================================ -->
+
+<!-- ============================================================
+     PRELOAD hero image 1 so it paints immediately (no flash)
+     SWAP: replace this URL with your real hero photo
+     ============================================================ -->
+<link rel="preload" as="image"
+  href="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2400&q=85"
+  fetchpriority="high" />
+
+<!-- FONTS: Cormorant Garamond (display) + Inter (body/UI) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Scroll progress bar — fills left-to-right as you scroll -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#" class="logo" data-cursor="link" aria-label="Chase Construction LLC — home">
+    <div class="logo-mark" aria-hidden="true">
+      <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M2 24 L14 4 L26 24 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M9 18 L14 10 L19 18" stroke="#c44a1a" stroke-width="1.5" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      Chase Construction
+      <span class="sub">Hailey · Idaho</span>
+    </div>
+  </a>
+
+  <!-- Desktop nav links -->
+  <ul class="nav-links" role="list">
+    <li><a href="#about"    >About</a></li>
+    <li><a href="#services" >Services</a></li>
+    <li><a href="#work"     >Work</a></li>
+    <li><a href="#estimate" >Estimate</a></li>
+    <li><a href="#faq"      >FAQ</a></li>
+    <li><a href="tel:+12087202611" class="nav-phone" aria-label="Call (208) 720-2611">(208) 720-2611</a></li>
+    <li><a href="#contact"  class="nav-cta">Get a Bid</a></li>
+  </ul>
+
+  <!-- Hamburger — visible on mobile only -->
+  <button class="hamburger" id="hamburger"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="mobileNav">
+    <span class="ham-line"></span>
+    <span class="ham-line"></span>
+    <span class="ham-line"></span>
+  </button>
+</nav>
+
+<!-- ============================================================
+     MOBILE NAV DRAWER (slides in from right)
+     ============================================================ -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+  <ul class="mobile-nav-links" role="list">
+    <li><a href="#about"    id="mnAbout">About</a></li>
+    <li><a href="#services" id="mnServices">Services</a></li>
+    <li><a href="#work"     id="mnWork">Work</a></li>
+    <li><a href="#estimate" id="mnEstimate">Estimate</a></li>
+  </ul>
+  <a href="#contact" class="mobile-nav-cta" id="mnContact">Get a Bid →</a>
+  <a href="tel:+12087202611" class="mobile-nav-phone mono">208.720.2611</a>
+</div>
+<div class="mobile-overlay" id="mobileOverlay" aria-hidden="true"></div>
+
+<!-- ============================================================
+     HERO — Ken Burns crossfade between 3 images
+     SWAP IMAGES: replace the src URLs below with Mike's real photos.
+     Keep width/height attrs for proper layout hints.
+     ============================================================ -->
+<section class="hero" aria-label="Chase Construction — built honest, built here, built to last">
+
+  <!-- Slide 1 (loads first — preloaded above) -->
+  <div class="hero-slide active" aria-hidden="true">
+    <img
+      src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2400&q=85"
+      alt="Custom mountain home exterior — Chase Construction, Hailey Idaho"
+      class="hero-slide-img"
+      width="2400" height="1600"
+      fetchpriority="high"
+    />
+  </div>
+
+  <!-- Slide 2 — SWAP with a log/timber build photo -->
+  <div class="hero-slide" aria-hidden="true">
+    <img
+      src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=2400&q=85"
+      alt="Timber frame cabin construction — Chase Construction"
+      class="hero-slide-img"
+      width="2400" height="1600"
+      loading="lazy"
+    />
+  </div>
+
+  <!-- Slide 3 — SWAP with a remodel or addition photo -->
+  <div class="hero-slide" aria-hidden="true">
+    <img
+      src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=2400&q=85"
+      alt="Custom home addition — Wood River Valley, Idaho"
+      class="hero-slide-img"
+      width="2400" height="1600"
+      loading="lazy"
+    />
+  </div>
+
+  <!-- Vignette + grid overlay -->
+  <div class="hero-vignette"     aria-hidden="true"></div>
+  <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+  <!-- Top meta bar -->
+  <div class="hero-meta-top" aria-hidden="true">
+    <span class="mono corner live">Active · Booking 2026 Projects</span>
+    <span class="mono corner">↳ Wood River Valley · Est. 2003</span>
+  </div>
+
+  <!-- Main hero content -->
+  <div class="hero-inner">
+    <span class="mono hero-eyebrow">Hailey, Idaho · General Contractor</span>
+    <h1 class="hero-title">
+      <span class="line"><span>Built honest.</span></span>
+      <span class="line"><span>Built <em>here.</em></span></span>
+      <span class="line"><span>Built to last.</span></span>
+    </h1>
+    <div class="hero-bottom">
+      <p class="hero-tagline">
+        Owner-led general contracting in the Wood River Valley. Custom homes, log &amp; timber builds, additions, and remodels — finished <em>without surprises.</em>
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="hero-cta-btn" data-cursor="link">
+          Start a Project
+          <span class="arrow" aria-hidden="true"></span>
+        </a>
+        <span class="mono place">208.720.2611 · Mike Chase, Owner</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide indicator dots -->
+  <div class="hero-slide-dots" aria-hidden="true">
+    <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+    <button class="hero-dot"        data-slide="1" aria-label="Slide 2"></button>
+    <button class="hero-dot"        data-slide="2" aria-label="Slide 3"></button>
+  </div>
+
+  <div class="scroll-hint" aria-hidden="true">
+    <span class="mono">Scroll</span>
+    <span class="line"></span>
+  </div>
+</section>
+
+<!-- ============================================================
+     TICKER
+     ============================================================ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-item">Custom Homes</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Log &amp; Timber</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Kitchen Remodels</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Bathroom Remodels</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Additions</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Foundations</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Decks &amp; Outdoor</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Basement Finish</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Custom Homes</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Log &amp; Timber</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Kitchen Remodels</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Bathroom Remodels</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Additions</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Foundations</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Decks &amp; Outdoor</span><span class="ticker-dot">◆</span>
+    <span class="ticker-item">Basement Finish</span><span class="ticker-dot">◆</span>
+  </div>
+</div>
+
+<!-- ============================================================
+     INTRO / ABOUT
+     ============================================================ -->
+<section class="intro" id="about">
+  <div class="container intro-grid">
+    <div class="intro-side reveal">
+      <span class="mono section-tag">01 — The Approach</span>
+      <blockquote class="intro-quote">
+        "Every project is mine, start to finish. That's the whole point."
+      </blockquote>
+      <p class="mono intro-attribution">— Mike Chase, Owner / GC</p>
+    </div>
+    <div class="reveal">
+      <h2 class="intro-headline">A small shop with <em>real</em> standards. No layers, no run-around — just one builder who shows up.</h2>
+      <p class="intro-body">Chase Construction is a Hailey-based general contractor working across Hailey, Bellevue, Ketchum, and Sun Valley. We build new homes, log and timber frames, finish basements, add additions, and remodel kitchens and baths for homeowners who want their builder on-site, on-task, and accountable.</p>
+      <p class="intro-body"><strong>Mike Chase</strong> personally manages every job. That means clear timelines, honest budgets, and craftsmanship that holds up to a decade of mountain winters. If something isn't right, you don't call a hotline — you call Mike.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES ACCORDION
+     Tap any service to see details. To edit services, find the
+     .service-item blocks below and update the text.
+     ============================================================ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="services-header reveal">
+      <div>
+        <span class="mono section-tag">02 — Capabilities</span>
+        <h2 class="services-title">What we <em>build</em><br/>&amp; remodel.</h2>
+      </div>
+      <p class="services-sub">Fully licensed, fully insured, owner on-site for every phase. Tap any service to see what's included.</p>
+    </div>
+
+    <ul class="services-list reveal" role="list">
+
+      <!-- Service 01 -->
+      <li class="service-item">
+        <div class="service-row" role="button" tabindex="0" aria-expanded="false" aria-controls="svc-detail-0" data-cursor="link">
+          <span class="mono service-num" aria-hidden="true">/01</span>
+          <span class="service-name">Custom <em>Homes</em></span>
+          <span class="service-desc">Ground-up builds tailored to mountain living, climate, and lot. Foundation to finishes.</span>
+          <button class="service-toggle" aria-label="Expand Custom Homes" tabindex="-1" aria-hidden="true"></button>
+        </div>
+        <div class="service-detail" id="svc-detail-0" role="region">
+          <div class="service-detail-inner">
+            <ul class="service-detail-list" aria-label="Custom Homes services included">
+              <li>Site evaluation &amp; lot prep</li><li>Foundation &amp; framing</li>
+              <li>Mountain-spec insulation</li><li>Roofing &amp; siding</li>
+              <li>Interior finishes</li><li>Custom millwork</li>
+              <li>Plumbing &amp; electrical</li><li>HVAC for valley climate</li>
+              <li>Landscaping coordination</li><li>Permitting handled</li>
+            </ul>
+            <div class="service-detail-aside">
+              <p class="mono label">Typical Timeline</p>
+              <p class="text">"From the first dig to the last finish nail — one builder, one team, one accountable lead."</p>
+              <p class="meta">Project length: 9–14 months · Hailey, Bellevue, Ketchum, Sun Valley</p>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- Service 02 -->
+      <li class="service-item">
+        <div class="service-row" role="button" tabindex="0" aria-expanded="false" aria-controls="svc-detail-1" data-cursor="link">
+          <span class="mono service-num" aria-hidden="true">/02</span>
+          <span class="service-name">Log &amp; <em>Timber</em></span>
+          <span class="service-desc">Handcrafted log homes and timber frame construction built for the mountain climate.</span>
+          <button class="service-toggle" aria-label="Expand Log and Timber" tabindex="-1" aria-hidden="true"></button>
+        </div>
+        <div class="service-detail" id="svc-detail-1" role="region">
+          <div class="service-detail-inner">
+            <ul class="service-detail-list" aria-label="Log and Timber services included">
+              <li>Handcrafted log construction</li><li>Timber frame systems</li>
+              <li>Dovetail &amp; notch joinery</li><li>Structural insulated panels</li>
+              <li>Log sourcing &amp; selection</li><li>Chinking &amp; sealing</li>
+              <li>Stone &amp; masonry integration</li><li>Metal roof systems</li>
+              <li>Custom stairways</li><li>Great room &amp; loft builds</li>
+            </ul>
+            <div class="service-detail-aside">
+              <p class="mono label">Typical Timeline</p>
+              <p class="text">"There's nothing like a log home done right. The craft shows in every joint."</p>
+              <p class="meta">Project length: 10–16 months · Full log or timber hybrid builds</p>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- Service 03 -->
+      <li class="service-item">
+        <div class="service-row" role="button" tabindex="0" aria-expanded="false" aria-controls="svc-detail-2" data-cursor="link">
+          <span class="mono service-num" aria-hidden="true">/03</span>
+          <span class="service-name">Kitchen <em>Remodels</em></span>
+          <span class="service-desc">Full gut renovations, cabinetry, stone, and layout reconfigurations.</span>
+          <button class="service-toggle" aria-label="Expand Kitchen Remodels" tabindex="-1" aria-hidden="true"></button>
+        </div>
+        <div class="service-detail" id="svc-detail-2" role="region">
+          <div class="service-detail-inner">
+            <ul class="service-detail-list">
+              <li>Layout reconfiguration</li><li>Custom &amp; semi-custom cabinetry</li>
+              <li>Stone &amp; quartz countertops</li><li>Backsplash &amp; tile</li>
+              <li>Appliance installation</li><li>Flooring</li>
+              <li>Lighting design</li><li>Plumbing relocation</li>
+              <li>Pantry build-outs</li><li>Island construction</li>
+            </ul>
+            <div class="service-detail-aside">
+              <p class="mono label">Typical Timeline</p>
+              <p class="text">"The kitchen is where the house lives — we build them to last 25 years, not 5."</p>
+              <p class="meta">Project length: 6–12 weeks · Mid-grade to luxury finishes</p>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- Service 04 -->
+      <li class="service-item">
+        <div class="service-row" role="button" tabindex="0" aria-expanded="false" aria-controls="svc-detail-3" data-cursor="link">
+          <span class="mono service-num" aria-hidden="true">/04</span>
+          <span class="service-name">Bathroom <em>Remodels</em></span>
+          <span class="service-desc">Primary suites, guest baths, tile work, and full-spec waterproofing.</span>
+          <button class="service-toggle" aria-label="Expand Bathroom Remodels" tabindex="-1" aria-hidden="true"></button>
+        </div>
+        <div class="service-detail" id="svc-detail-3" role="region">
+          <div class="service-detail-inner">
+            <ul class="service-detail-list">
+              <li>Full waterproofing systems</li><li>Custom tile &amp; stone</li>
+              <li>Curbless &amp; walk-in showers</li><li>Heated floors</li>
+              <li>Vanities &amp; storage</li><li>Plumbing fixtures</li>
+              <li>Steam &amp; spa upgrades</li><li>Ventilation correction</li>
+              <li>Lighting</li><li>Layout reconfiguration</li>
+            </ul>
+            <div class="service-detail-aside">
+              <p class="mono label">Typical Timeline</p>
+              <p class="text">"Done right means waterproofed right. The wrong contractor costs you a remodel twice."</p>
+              <p class="meta">Project length: 4–8 weeks · Primary suites &amp; guest baths</p>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- Service 05 -->
+      <li class="service-item">
+        <div class="service-row" role="button" tabindex="0" aria-expanded="false" aria-controls="svc-detail-4" data-cursor="link">
+          <span class="mono service-num" aria-hidden="true">/05</span>
+          <span class="service-name">Home <em>Additions</em></span>
+          <span class="service-desc">Second-story builds, mudrooms, in-law suites — seamless tie-ins to existing structures.</span>
+          <button class="service-toggle" aria-label="Expand Home Additions" tabindex="-1" aria-hidden="true"></button>
+        </div>
+        <div class="service-detail" id="svc-detail-4" role="region">
+          <div class="service-detail-inner">
+            <ul class="service-detail-list">
+              <li>Second-story additions</li><li>In-law / guest suites</li>
+              <li>Mudroom &amp; entry builds</li><li>Garage additions</li>
+              <li>Sunrooms &amp; bonus rooms</li><li>Structural engineering coordination</li>
+              <li>Roof tie-ins</li><li>Foundation extensions</li>
+              <li>Permit &amp; HOA navigation</li><li>Exterior matching</li>
+            </ul>
+            <div class="service-detail-aside">
+              <p class="mono label">Typical Timeline</p>
+              <p class="text">"An addition done right looks like the house always had it. That's the goal."</p>
+              <p class="meta">Project length: 3–7 months · Permit &amp; structural support included</p>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- Service 06 -->
+      <li class="service-item">
+        <div class="service-row" role="button" tabindex="0" aria-expanded="false" aria-controls="svc-detail-5" data-cursor="link">
+          <span class="mono service-num" aria-hidden="true">/06</span>
+          <span class="service-name">Basement <em>Finishing</em></span>
+          <span class="service-desc">Living space, rec rooms, additional bedrooms — fully permitted and inspected.</span>
+          <button class="service-toggle" aria-label="Expand Basement Finishing" tabindex="-1" aria-hidden="true"></button>
+        </div>
+        <div class="service-detail" id="svc-detail-5" role="region">
+          <div class="service-detail-inner">
+            <ul class="service-detail-list">
+              <li>Egress windows</li><li>Bedrooms &amp; bathrooms</li>
+              <li>Rec rooms &amp; theaters</li><li>Bars &amp; kitchenettes</li>
+              <li>Insulation &amp; vapor barriers</li><li>Drywall &amp; finishing</li>
+              <li>Flooring (LVP, carpet, tile)</li><li>Electrical &amp; HVAC extensions</li>
+              <li>Permitting &amp; inspections</li><li>Storage solutions</li>
+            </ul>
+            <div class="service-detail-aside">
+              <p class="mono label">Typical Timeline</p>
+              <p class="text">"Doubling your livable square footage for a fraction of an addition's cost."</p>
+              <p class="meta">Project length: 6–10 weeks · Fully permitted</p>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- Service 07 -->
+      <li class="service-item">
+        <div class="service-row" role="button" tabindex="0" aria-expanded="false" aria-controls="svc-detail-6" data-cursor="link">
+          <span class="mono service-num" aria-hidden="true">/07</span>
+          <span class="service-name">Foundations &amp; <em>Concrete</em></span>
+          <span class="service-desc">Full foundation systems, retaining walls, and flatwork for new builds and repairs.</span>
+          <button class="service-toggle" aria-label="Expand Foundations" tabindex="-1" aria-hidden="true"></button>
+        </div>
+        <div class="service-detail" id="svc-detail-6" role="region">
+          <div class="service-detail-inner">
+            <ul class="service-detail-list">
+              <li>Full basement foundations</li><li>Crawl space systems</li>
+              <li>Slab-on-grade</li><li>Stem wall construction</li>
+              <li>Retaining walls</li><li>Concrete flatwork</li>
+              <li>Heated slab &amp; radiant prep</li><li>Waterproofing &amp; drainage</li>
+              <li>Foundation repairs</li><li>Garage slabs</li>
+            </ul>
+            <div class="service-detail-aside">
+              <p class="mono label">Typical Timeline</p>
+              <p class="text">"Everything is built on the foundation — we don't cut corners where it counts most."</p>
+              <p class="meta">Project length: 2–4 weeks · Valley freeze depth compliance</p>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <!-- Service 08 -->
+      <li class="service-item">
+        <div class="service-row" role="button" tabindex="0" aria-expanded="false" aria-controls="svc-detail-7" data-cursor="link">
+          <span class="mono service-num" aria-hidden="true">/08</span>
+          <span class="service-name">Decks &amp; <em>Outdoor</em></span>
+          <span class="service-desc">All-weather decks, covered patios, and outdoor living built for the valley climate.</span>
+          <button class="service-toggle" aria-label="Expand Decks and Outdoor" tabindex="-1" aria-hidden="true"></button>
+        </div>
+        <div class="service-detail" id="svc-detail-7" role="region">
+          <div class="service-detail-inner">
+            <ul class="service-detail-list">
+              <li>Composite &amp; cedar decking</li><li>Covered patios</li>
+              <li>Outdoor kitchens</li><li>Pergolas &amp; shade structures</li>
+              <li>Fire pits &amp; features</li><li>Railings &amp; cable systems</li>
+              <li>Steps &amp; landings</li><li>Snow-load engineering</li>
+              <li>Drainage &amp; flashing</li><li>Multi-level layouts</li>
+            </ul>
+            <div class="service-detail-aside">
+              <p class="mono label">Typical Timeline</p>
+              <p class="text">"Built for snow load, sun, and the kind of summers we wait all year for."</p>
+              <p class="meta">Project length: 3–6 weeks · Engineered for valley climate</p>
+            </div>
+          </div>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     PROCESS
+     ============================================================ -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="process-header reveal">
+      <div>
+        <span class="mono section-tag" style="color: var(--ochre);">03 — How It Goes</span>
+        <h2 class="process-title">A project, <em>start</em><br/>to finish.</h2>
+      </div>
+      <p class="process-intro">No mystery, no slick sales pitch. Four clear stages — you'll know exactly where things stand at every one.</p>
+    </div>
+    <div class="process-steps reveal">
+      <div class="step" data-cursor="link">
+        <div class="step-marker" aria-hidden="true">i.</div>
+        <p class="mono step-num">Step 01</p>
+        <h3 class="step-title">Walkthrough</h3>
+        <p class="step-body">We meet on-site. You walk me through what you want. I listen, ask the right questions, and tell you honestly what's possible.</p>
+      </div>
+      <div class="step" data-cursor="link">
+        <div class="step-marker" aria-hidden="true">ii.</div>
+        <p class="mono step-num">Step 02</p>
+        <h3 class="step-title">Honest Bid</h3>
+        <p class="step-body">Itemized scope, real numbers, a realistic timeline. No teaser pricing or surprise change orders down the road.</p>
+      </div>
+      <div class="step" data-cursor="link">
+        <div class="step-marker" aria-hidden="true">iii.</div>
+        <p class="mono step-num">Step 03</p>
+        <h3 class="step-title">Build</h3>
+        <p class="step-body">Mike on-site, daily progress, weekly check-ins. Trades I trust. Clean job sites. Permits and inspections handled for you.</p>
+      </div>
+      <div class="step" data-cursor="link">
+        <div class="step-marker" aria-hidden="true">iv.</div>
+        <p class="mono step-num">Step 04</p>
+        <h3 class="step-title">Deliver</h3>
+        <p class="step-body">Final walkthrough, punch list closed out, warranty in writing. We answer the phone after the keys are turned over.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WORK GALLERY — Filterable portfolio
+     To add a project: add a new data entry in script.js under
+     the PROJECTS array, then add a matching .gallery-card below.
+     ============================================================ -->
+<section class="gallery" id="work">
+  <div class="container">
+    <div class="gallery-header reveal">
+      <div>
+        <span class="mono section-tag">04 — Our Work</span>
+        <h2 class="gallery-title">Built in the <em>valley.</em></h2>
+      </div>
+      <!-- Filter buttons — clicking filters the cards below -->
+      <div class="gallery-filters" role="tablist" aria-label="Filter projects by type">
+        <button class="gallery-filter active" data-filter="all"     role="tab" aria-selected="true">All</button>
+        <button class="gallery-filter"        data-filter="custom"  role="tab" aria-selected="false">Custom Homes</button>
+        <button class="gallery-filter"        data-filter="log"     role="tab" aria-selected="false">Log Builds</button>
+        <button class="gallery-filter"        data-filter="remodel" role="tab" aria-selected="false">Remodels</button>
+        <button class="gallery-filter"        data-filter="addition"role="tab" aria-selected="false">Additions</button>
+      </div>
+    </div>
+
+    <div class="gallery-grid reveal" id="galleryGrid" role="list">
+
+      <!-- Card 0 — Custom Home 1 -->
+      <article class="gallery-card" data-category="custom" data-project="0" role="listitem"
+        tabindex="0" aria-label="Open Elkhorn Ridge Residence project">
+        <div class="gallery-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+            alt="Elkhorn Ridge custom home exterior — Chase Construction, Ketchum Idaho"
+            loading="lazy" width="800" height="600"
+          />
+          <div class="gallery-card-overlay" aria-hidden="true">
+            <span class="view-label mono">View Project</span>
+          </div>
+        </div>
+        <div class="gallery-card-info">
+          <span class="gallery-card-tag mono">Custom Home</span>
+          <h3 class="gallery-card-title">Elkhorn Ridge Residence</h3>
+          <p class="gallery-card-loc mono">Ketchum, ID · 2024</p>
+        </div>
+      </article>
+
+      <!-- Card 1 — Custom Home 2 -->
+      <article class="gallery-card" data-category="custom" data-project="1" role="listitem"
+        tabindex="0" aria-label="Open Warm Springs Modern project">
+        <div class="gallery-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80"
+            alt="Warm Springs Modern home — Chase Construction, Sun Valley Idaho"
+            loading="lazy" width="800" height="600"
+          />
+          <div class="gallery-card-overlay" aria-hidden="true">
+            <span class="view-label mono">View Project</span>
+          </div>
+        </div>
+        <div class="gallery-card-info">
+          <span class="gallery-card-tag mono">Custom Home</span>
+          <h3 class="gallery-card-title">Warm Springs Modern</h3>
+          <p class="gallery-card-loc mono">Sun Valley, ID · 2023</p>
+        </div>
+      </article>
+
+      <!-- Card 2 — Log Build 1 -->
+      <article class="gallery-card" data-category="log" data-project="2" role="listitem"
+        tabindex="0" aria-label="Open Galena Log Retreat project">
+        <div class="gallery-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=800&q=80"
+            alt="Galena log retreat — Chase Construction, Bellevue Idaho"
+            loading="lazy" width="800" height="600"
+          />
+          <div class="gallery-card-overlay" aria-hidden="true">
+            <span class="view-label mono">View Project</span>
+          </div>
+        </div>
+        <div class="gallery-card-info">
+          <span class="gallery-card-tag mono">Log Build</span>
+          <h3 class="gallery-card-title">Galena Log Retreat</h3>
+          <p class="gallery-card-loc mono">Bellevue, ID · 2023</p>
+        </div>
+      </article>
+
+      <!-- Card 3 — Log Build 2 -->
+      <article class="gallery-card" data-category="log" data-project="3" role="listitem"
+        tabindex="0" aria-label="Open Friedman Ranch Timber Frame project">
+        <div class="gallery-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1449157291145-7efd050a4d0e?auto=format&fit=crop&w=800&q=80"
+            alt="Timber frame cabin — Chase Construction, Hailey Idaho"
+            loading="lazy" width="800" height="600"
+          />
+          <div class="gallery-card-overlay" aria-hidden="true">
+            <span class="view-label mono">View Project</span>
+          </div>
+        </div>
+        <div class="gallery-card-info">
+          <span class="gallery-card-tag mono">Log Build</span>
+          <h3 class="gallery-card-title">Friedman Ranch Timber Frame</h3>
+          <p class="gallery-card-loc mono">Hailey, ID · 2022</p>
+        </div>
+      </article>
+
+      <!-- Card 4 — Remodel 1 -->
+      <article class="gallery-card" data-category="remodel" data-project="4" role="listitem"
+        tabindex="0" aria-label="Open Horseback Hollow Kitchen project">
+        <div class="gallery-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80"
+            alt="Horseback Hollow kitchen remodel — Chase Construction, Hailey Idaho"
+            loading="lazy" width="800" height="600"
+          />
+          <div class="gallery-card-overlay" aria-hidden="true">
+            <span class="view-label mono">View Project</span>
+          </div>
+        </div>
+        <div class="gallery-card-info">
+          <span class="gallery-card-tag mono">Remodel</span>
+          <h3 class="gallery-card-title">Horseback Hollow Kitchen</h3>
+          <p class="gallery-card-loc mono">Hailey, ID · 2024</p>
+        </div>
+      </article>
+
+      <!-- Card 5 — Remodel 2 -->
+      <article class="gallery-card" data-category="remodel" data-project="5" role="listitem"
+        tabindex="0" aria-label="Open River Street Primary Bath project">
+        <div class="gallery-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=80"
+            alt="Primary bathroom remodel — Chase Construction, Ketchum Idaho"
+            loading="lazy" width="800" height="600"
+          />
+          <div class="gallery-card-overlay" aria-hidden="true">
+            <span class="view-label mono">View Project</span>
+          </div>
+        </div>
+        <div class="gallery-card-info">
+          <span class="gallery-card-tag mono">Remodel</span>
+          <h3 class="gallery-card-title">River Street Primary Bath</h3>
+          <p class="gallery-card-loc mono">Ketchum, ID · 2024</p>
+        </div>
+      </article>
+
+      <!-- Card 6 — Addition 1 -->
+      <article class="gallery-card" data-category="addition" data-project="6" role="listitem"
+        tabindex="0" aria-label="Open Croy Canyon Master Suite project">
+        <div class="gallery-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=800&q=80"
+            alt="Croy Canyon master suite addition — Chase Construction, Bellevue Idaho"
+            loading="lazy" width="800" height="600"
+          />
+          <div class="gallery-card-overlay" aria-hidden="true">
+            <span class="view-label mono">View Project</span>
+          </div>
+        </div>
+        <div class="gallery-card-info">
+          <span class="gallery-card-tag mono">Addition</span>
+          <h3 class="gallery-card-title">Croy Canyon Master Suite</h3>
+          <p class="gallery-card-loc mono">Bellevue, ID · 2023</p>
+        </div>
+      </article>
+
+      <!-- Card 7 — Addition 2 -->
+      <article class="gallery-card" data-category="addition" data-project="7" role="listitem"
+        tabindex="0" aria-label="Open Northridge Mudroom and Garage project">
+        <div class="gallery-card-img">
+          <img
+            src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=800&q=80"
+            alt="Northridge mudroom and garage addition — Chase Construction, Sun Valley Idaho"
+            loading="lazy" width="800" height="600"
+          />
+          <div class="gallery-card-overlay" aria-hidden="true">
+            <span class="view-label mono">View Project</span>
+          </div>
+        </div>
+        <div class="gallery-card-info">
+          <span class="gallery-card-tag mono">Addition</span>
+          <h3 class="gallery-card-title">Northridge Mudroom + Garage</h3>
+          <p class="gallery-card-loc mono">Sun Valley, ID · 2022</p>
+        </div>
+      </article>
+
+    </div><!-- /gallery-grid -->
+  </div>
+</section>
+
+<!-- ============================================================
+     LIGHTBOX MODAL — opened by clicking gallery cards
+     ============================================================ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Project photo viewer" aria-hidden="true">
+  <div class="lb-left">
+    <img src="" alt="" id="lbImage" class="lb-image" />
+    <button class="lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+    <button class="lb-next" id="lbNext" aria-label="Next photo">›</button>
+  </div>
+  <div class="lb-right">
+    <button class="lb-close" id="lbClose" aria-label="Close project viewer">✕</button>
+    <span class="lb-tag mono" id="lbTag"></span>
+    <h2 class="lb-title"    id="lbTitle"></h2>
+    <p  class="lb-location mono" id="lbLocation"></p>
+    <p  class="lb-desc"     id="lbDesc"></p>
+    <div class="lb-thumbs"  id="lbThumbs" role="list" aria-label="Project photos"></div>
+  </div>
+</div>
+
+<!-- ============================================================
+     BEFORE / AFTER SLIDER
+     SWAP: replace the two img src URLs with real before/after photos.
+     The handle is draggable — works with mouse and touch.
+     ============================================================ -->
+<section class="ba-section" aria-label="Before and after remodel comparison">
+  <div class="container">
+    <div class="ba-header reveal">
+      <div>
+        <span class="mono section-tag">05 — Before &amp; After</span>
+        <h2 class="ba-title">The <em>transformation</em><br/>speaks for itself.</h2>
+      </div>
+      <p class="ba-sub">Drag the handle to compare. This Hailey kitchen went from 1990s builder-grade to fully custom in 9 weeks.</p>
+    </div>
+    <div class="ba-wrap reveal">
+      <div class="ba-container" id="baContainer" aria-label="Drag to compare before and after">
+
+        <!-- AFTER image (bottom layer — full width always visible) -->
+        <!-- SWAP: replace with your real "after" photo -->
+        <img
+          src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?auto=format&fit=crop&w=1600&q=85"
+          alt="After: fully remodeled kitchen with custom cabinetry — Chase Construction"
+          class="ba-img ba-after"
+          loading="lazy" width="1600" height="900"
+        />
+
+        <!-- BEFORE image (top layer — clipped to show left portion) -->
+        <!-- SWAP: replace with your real "before" photo -->
+        <img
+          src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1600&q=85"
+          alt="Before: dated kitchen prior to remodel — Chase Construction"
+          class="ba-img ba-before"
+          id="baBeforeImg"
+          loading="lazy" width="1600" height="900"
+        />
+
+        <!-- Draggable handle -->
+        <div class="ba-handle" id="baHandle" role="slider"
+          aria-label="Before/after comparison slider"
+          aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <div class="ba-handle-btn" aria-hidden="true">‹ ›</div>
+        </div>
+
+        <span class="ba-label before-lbl mono" aria-hidden="true">Before</span>
+        <span class="ba-label after-lbl  mono" aria-hidden="true">After</span>
+      </div>
+      <p class="ba-project-note mono">Horseback Hollow Kitchen · Hailey, ID · 2024 · Chase Construction LLC</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     STATS
+     ============================================================ -->
+<section class="stats">
+  <div class="stats-grid reveal">
+    <p class="stats-lead">Local builder, local accountability — the kind of contractor the Valley used to be full of.</p>
+    <div>
+      <div class="stat-num" data-count="100" data-suffix="%">0<em>%</em></div>
+      <p class="mono stat-label">Owner On-Site</p>
+    </div>
+    <div>
+      <div class="stat-num">5<em>★</em></div>
+      <p class="mono stat-label">Google Rating</p>
+    </div>
+    <div>
+      <div class="stat-num"><em>WRV</em></div>
+      <p class="mono stat-label">Service Area</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ESTIMATOR — interactive ballpark calculator
+     When "Get an Exact Quote" is clicked, it scrolls to the
+     contact form and pre-fills the project type, size, and finish.
+     ============================================================ -->
+<section class="estimator" id="estimate">
+  <div class="estimator-grid">
+    <div class="reveal">
+      <span class="mono section-tag">06 — Ballpark Estimator</span>
+      <h2 class="estimator-headline">Get a <em>rough number</em> in 30 seconds.</h2>
+      <p class="estimator-sub">Pick your project, set the size, choose your finish level. You'll see a real-world range based on what we actually charge in the valley — not a national average.</p>
+      <p class="estimator-disclaimer">Note · Estimates are ballpark only. Final pricing depends on lot conditions, scope, materials, and permits. A free walkthrough gives you a real number.</p>
+    </div>
+    <div class="estimator-card reveal">
+
+      <!-- Step 1: Project Type -->
+      <div class="est-step">
+        <div class="est-label">
+          <span class="mono">Project Type</span>
+          <span class="mono num">01 / 03</span>
+        </div>
+        <div class="est-options" id="estType" role="group" aria-label="Select project type">
+          <button class="est-option active" data-type="kitchen">Kitchen</button>
+          <button class="est-option"        data-type="bathroom">Bathroom</button>
+          <button class="est-option"        data-type="addition">Addition</button>
+          <button class="est-option"        data-type="basement">Basement</button>
+          <button class="est-option"        data-type="deck">Deck</button>
+          <button class="est-option"        data-type="custom">Custom Home</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Size Slider -->
+      <div class="est-step">
+        <div class="est-label">
+          <span class="mono">Approximate Size</span>
+          <span class="mono num">02 / 03</span>
+        </div>
+        <div class="est-slider-wrap">
+          <input type="range" class="est-slider" id="estSize"
+            min="50" max="500" value="200" step="10"
+            aria-label="Project size in square feet"
+            aria-valuemin="50" aria-valuemax="500" aria-valuenow="200" />
+          <div class="est-value">
+            <span><strong id="estSizeVal">200</strong> sq ft</span>
+            <span id="estSizeHint">Mid-size remodel</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3: Finish Level -->
+      <div class="est-step">
+        <div class="est-label">
+          <span class="mono">Finish Level</span>
+          <span class="mono num">03 / 03</span>
+        </div>
+        <div class="est-options" id="estFinish" role="group" aria-label="Select finish level">
+          <button class="est-option"        data-finish="standard">Standard</button>
+          <button class="est-option active" data-finish="midgrade">Mid-grade</button>
+          <button class="est-option"        data-finish="luxury">Luxury</button>
+        </div>
+      </div>
+
+      <!-- Estimate result -->
+      <div class="est-result" aria-live="polite" aria-atomic="true">
+        <p class="mono est-result-label">Estimated Range</p>
+        <p class="est-result-range" id="estRange">$30K <em>—</em> $50K</p>
+        <p class="est-result-meta"  id="estMeta">Mid-grade kitchen remodel, ~200 sq ft</p>
+        <button class="est-cta" id="estCta" type="button">
+          Get an Exact Quote →
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS
+     To add a testimonial: copy a .testimonial-slide block and
+     add a matching .t-dot in the nav below.
+     ============================================================ -->
+<section class="testimonials" aria-label="Client testimonials">
+  <div class="container">
+    <div class="testimonials-inner reveal">
+
+      <!-- Slide 1 -->
+      <div class="testimonial-slide active" role="group" aria-label="Testimonial 1 of 3">
+        <div class="testimonial-mark" aria-hidden="true">"</div>
+        <p class="testimonial-text">Small business that is worthy of his work. Mike, the owner, is creative and dedicated to helping every client.</p>
+        <div class="testimonial-cite">
+          <span class="mono">Verified Google Review</span>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="testimonial-slide" role="group" aria-label="Testimonial 2 of 3">
+        <div class="testimonial-mark" aria-hidden="true">"</div>
+        <p class="testimonial-text">Mike stayed on budget and finished two weeks ahead of schedule. Best contractor experience we've had in 20 years of homeownership.</p>
+        <div class="testimonial-cite">
+          <span class="mono">Homeowner · Ketchum, ID</span>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="testimonial-slide" role="group" aria-label="Testimonial 3 of 3">
+        <div class="testimonial-mark" aria-hidden="true">"</div>
+        <p class="testimonial-text">He's the only contractor I've worked with who actually answers his phone. The kitchen he built for us is better than anything we've seen in a magazine.</p>
+        <div class="testimonial-cite">
+          <span class="mono">Homeowner · Sun Valley, ID</span>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="testimonial-nav" aria-label="Testimonial navigation">
+        <button class="testimonial-arrow" id="prevTestimonial" aria-label="Previous testimonial">←</button>
+        <div class="testimonial-dots" role="tablist" aria-label="Testimonial indicators">
+          <button class="t-dot active" data-index="0" role="tab" aria-selected="true"  aria-label="Testimonial 1"></button>
+          <button class="t-dot"        data-index="1" role="tab" aria-selected="false" aria-label="Testimonial 2"></button>
+          <button class="t-dot"        data-index="2" role="tab" aria-selected="false" aria-label="Testimonial 3"></button>
+        </div>
+        <button class="testimonial-arrow" id="nextTestimonial" aria-label="Next testimonial">→</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FAQ ACCORDION
+     To edit questions/answers, find the .faq-item blocks below.
+     ============================================================ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-header reveal">
+      <div>
+        <span class="mono section-tag">07 — Common Questions</span>
+        <h2 class="faq-title">Things people <em>ask</em><br/>before they hire us.</h2>
+      </div>
+      <p class="faq-sub">Honest answers, no sales spin. Still have a question? Call Mike directly.</p>
+    </div>
+
+    <div class="faq-list reveal" role="list">
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-0">
+          How long does a typical remodel or addition take?
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" id="faq-ans-0" role="region">
+          <div class="faq-answer-inner">
+            It depends on scope. A kitchen remodel typically runs <strong>6–12 weeks</strong>. A bathroom is <strong>4–8 weeks</strong>. A home addition is <strong>3–7 months</strong>, and a custom home is <strong>9–14 months</strong>. I give you a realistic timeline in writing before we start, and I stick to it. If something changes, you hear it from me directly — not through a sub.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-1">
+          What does a deposit look like, and when do I pay the rest?
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" id="faq-ans-1" role="region">
+          <div class="faq-answer-inner">
+            Standard structure is <strong>10–15% to sign</strong>, then draws tied to project milestones — foundation, framing, rough-in, drywall, finish. You never pay for work that hasn't been done. Final payment is due at punch-list completion. I'll walk you through the draw schedule before you sign anything.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-2">
+          How do you handle change orders?
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" id="faq-ans-2" role="region">
+          <div class="faq-answer-inner">
+            Every change gets a written change order with a cost and schedule impact <strong>before any work starts</strong>. No surprises on the final invoice. I document everything clearly, and nothing gets added to your bill without your signature. This is probably the #1 thing that ruins contractor relationships, and I take it seriously.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-3">
+          Do you pull permits, and do I need them for my project?
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" id="faq-ans-3" role="region">
+          <div class="faq-answer-inner">
+            Yes — I handle all permitting. <strong>Most structural work requires a permit</strong>: additions, new builds, significant remodels, egress windows, and electrical/plumbing changes. Blaine County and the City of Hailey both require permits for this work. Unpermitted work creates problems when you sell. I won't do work that should be permitted without one.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-4">
+          What kind of warranty do you provide?
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" id="faq-ans-4" role="region">
+          <div class="faq-answer-inner">
+            I provide a <strong>1-year workmanship warranty</strong> on all projects, in writing. Structural components carry a longer warranty per Idaho state law. Beyond the warranty period, I'm still reachable — if something isn't right years later, call me. I've been building in this valley for 20+ years and my reputation depends on standing behind my work.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-5">
+          Can you work with my architect or designer, or do I need one?
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" id="faq-ans-5" role="region">
+          <div class="faq-answer-inner">
+            Both. I work regularly with the architects and designers clients bring to the table — and I can recommend local professionals if you need one. For smaller remodels, I often work directly from a design sketch or Pinterest board. For custom homes and larger additions, I'll let you know if you'll need stamped plans for permitting.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-6">
+          Do you offer financing?
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" id="faq-ans-6" role="region">
+          <div class="faq-answer-inner">
+            I don't offer in-house financing, but I can point you toward <strong>construction-to-permanent loans</strong> and renovation loans (203k, HomeStyle) through local lenders I've worked with. Many homeowners in the valley also use a HELOC for remodels. I'm happy to talk through options during our first walkthrough.
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-7">
+          How far out are you booking, and how do I get on the schedule?
+          <span class="faq-icon" aria-hidden="true"></span>
+        </button>
+        <div class="faq-answer" id="faq-ans-7" role="region">
+          <div class="faq-answer-inner">
+            I'm currently booking <strong>2026 projects</strong>. The best way to get on the schedule is to reach out now — a lot of our starts book 3–6 months in advance. Fill out the form below or call me directly at <a href="tel:+12087202611" style="color: var(--ember);">(208) 720-2611</a>. I respond to every inquiry personally, usually same day.
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /faq-list -->
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT FORM
+     Powered by Formspree. To activate:
+     1. Create a free account at formspree.io
+     2. Create a new form and copy your form ID
+     3. Replace YOUR_FORM_ID in script.js (search for FORMSPREE)
+     ============================================================ -->
+<section class="contact" id="contact">
+  <div class="contact-grid">
+
+    <!-- Left column: contact info -->
+    <div class="reveal">
+      <span class="mono section-tag" style="color: var(--ochre);">08 — Get In Touch</span>
+      <h2 class="contact-headline">Let's talk about <em>your</em> build.</h2>
+      <p class="contact-sub">Free walkthrough, honest assessment, no pressure. I respond to every inquiry personally — usually same day.</p>
+      <div class="contact-cards">
+        <a class="contact-card" href="tel:+12087202611" data-cursor="link" aria-label="Call Mike Chase at (208) 720-2611">
+          <div>
+            <p class="mono label">Call Mike Direct</p>
+            <p class="value">(208) 720-2611</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="contact-card" href="https://maps.google.com/?q=221+S+River+St+Hailey+ID" target="_blank" rel="noopener noreferrer" data-cursor="link" aria-label="View office address on Google Maps">
+          <div>
+            <p class="mono label">Office</p>
+            <p class="value">221 S River St, Suite 1D<br/>Hailey, Idaho 83333</p>
+          </div>
+          <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <div class="contact-card" style="cursor: default;">
+          <div>
+            <p class="mono label">Hours</p>
+            <p class="value" style="font-size: 1.05rem; line-height: 1.6;">Mon – Fri, 8:00 – 5:00<br/>After-hours by appointment</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right column: form -->
+    <div class="contact-form reveal" id="contactFormWrap">
+
+      <!-- Success state (shown after submit) -->
+      <div class="form-success" id="formSuccess">
+        <div class="check" aria-hidden="true">✓</div>
+        <h3 class="form-success-title">Message received.</h3>
+        <p class="form-success-body">Thanks — Mike will be in touch personally, usually same day. You can also call directly at <a href="tel:+12087202611" style="color: var(--ochre);">(208) 720-2611</a>.</p>
+      </div>
+
+      <!-- The actual form -->
+      <form id="contactForm" novalidate aria-label="Project inquiry form">
+        <h3 class="form-title">Project <em>Inquiry</em></h3>
+        <p class="form-sub">A few details and I'll be in touch.</p>
+
+        <div class="form-row">
+          <label class="mono form-label" for="formName">Name *</label>
+          <input class="form-input" type="text" id="formName" name="name"
+            required autocomplete="name" placeholder="Your full name" />
+        </div>
+        <div class="form-row">
+          <label class="mono form-label" for="formPhone">Phone *</label>
+          <input class="form-input" type="tel" id="formPhone" name="phone"
+            required autocomplete="tel" placeholder="(208) 555-0100" />
+        </div>
+        <div class="form-row">
+          <label class="mono form-label" for="formEmail">Email *</label>
+          <input class="form-input" type="email" id="formEmail" name="email"
+            required autocomplete="email" placeholder="you@example.com" />
+        </div>
+        <div class="form-row">
+          <label class="mono form-label" for="formProjectType">Project Type</label>
+          <select class="form-select" id="formProjectType" name="project_type">
+            <option value="Custom Home">Custom Home</option>
+            <option value="Log / Timber Home">Log / Timber Home</option>
+            <option value="Kitchen Remodel">Kitchen Remodel</option>
+            <option value="Bathroom Remodel">Bathroom Remodel</option>
+            <option value="Addition">Addition</option>
+            <option value="Basement Finish">Basement Finish</option>
+            <option value="Foundation">Foundation</option>
+            <option value="Deck / Outdoor">Deck / Outdoor</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label class="mono form-label" for="formMessage">Tell me about it</label>
+          <textarea class="form-textarea" id="formMessage" name="message"
+            rows="3" placeholder="Brief description of your project, timeline, and location..."></textarea>
+        </div>
+
+        <!-- Hidden fields pre-filled by the estimator -->
+        <input type="hidden" id="hiddenEstType"   name="_est_project_type" value="" />
+        <input type="hidden" id="hiddenEstSize"   name="_est_size_sqft"    value="" />
+        <input type="hidden" id="hiddenEstFinish" name="_est_finish_level" value="" />
+
+        <!-- Error message (shown on submit failure) -->
+        <div class="form-error-msg" id="formErrorMsg" role="alert">
+          Something went wrong sending your message. Please call Mike directly at <strong>(208) 720-2611</strong> or try again.
+        </div>
+
+        <button class="form-submit" type="submit" id="formSubmitBtn">
+          <span id="formSubmitText">Send Inquiry</span>
+          <span aria-hidden="true" id="formSubmitArrow">→</span>
+        </button>
+      </form>
+
+    </div><!-- /contact-form -->
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer-inner">
+    <a href="#" class="logo" style="color: var(--paper);" data-cursor="link" aria-label="Chase Construction LLC — back to top">
+      <div class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M2 24 L14 4 L26 24 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M9 18 L14 10 L19 18" stroke="#c44a1a" stroke-width="1.5" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        Chase Construction LLC
+        <span class="sub">Built in the Wood River Valley</span>
+      </div>
+    </a>
+    <p class="footer-mark">Licensed &amp; insured · © 2026</p>
+    <p style="color: var(--ochre); font-size: 0.9rem; letter-spacing: -0.01em;">208.720.2611</p>
+    <a href="#" class="back-to-top" aria-label="Back to top">
+      <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 11V3M3 7l4-4 4 4"/></svg>
+      Back to top
+    </a>
+  </div>
+</footer>
+
+<!-- ============================================================
+     MOBILE STICKY CTA BAR — always visible on phones
+     ============================================================ -->
+<div class="mobile-cta-bar" aria-label="Quick contact">
+  <a href="tel:+12087202611" class="mobile-cta-call" aria-label="Call Mike at (208) 720-2611">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12 19.79 19.79 0 0 1 1.08 3.4 2 2 0 0 1 3.06 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16l.92.92z"/></svg>
+    Call Mike
+  </a>
+  <a href="#contact" class="mobile-cta-bid">Get a Bid →</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
